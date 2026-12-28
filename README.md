@@ -1,5 +1,7 @@
 # Pixel Art
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Pixel-Art/)**
+
 A pixel-art colouring app built in Unity. Pick a picture from the library and fill in the numbered pixels with the matching colours to reveal the artwork, in both 2D and 3D modes.
 
 ## Gameplay / Features
